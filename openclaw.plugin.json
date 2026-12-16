@@ -41,7 +41,7 @@
     },
     "webFetch.engine": {
       "label": "Fetch Engine",
-      "help": "crawler (plain HTTP, 1 credit), rendering (headless browser, 2 credits) or webunlocker (protected sites, 3 credits)."
+      "help": "crawler (plain HTTP, 100 credits), rendering (headless browser, 200 credits) or webunlocker (protected sites, 300 credits)."
     },
     "webFetch.onlyMainContent": {
       "label": "Main Content Only",

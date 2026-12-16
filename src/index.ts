@@ -74,7 +74,7 @@ const PiloterrScrapeSchema = {
     url: str("Public http(s) URL of the page to read."),
     engine: oneOf(
       ENGINES,
-      'Fetch engine: "crawler" (default, plain HTTP, 1 credit), "rendering" (headless browser for JavaScript pages, 2 credits) or "webunlocker" (anti-bot protected sites on Piloterr\'s allowed list, 3 credits).',
+      'Fetch engine: "crawler" (default, plain HTTP, 100 credits), "rendering" (headless browser for JavaScript pages, 200 credits) or "webunlocker" (anti-bot protected sites on Piloterr\'s allowed list, 300 credits).',
     ),
     extractMode: oneOf(
       EXTRACT_MODES,

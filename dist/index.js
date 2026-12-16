@@ -36,7 +36,7 @@ const PiloterrScrapeSchema = {
     type: "object",
     properties: {
         url: str("Public http(s) URL of the page to read."),
-        engine: oneOf(ENGINES, 'Fetch engine: "crawler" (default, plain HTTP, 1 credit), "rendering" (headless browser for JavaScript pages, 2 credits) or "webunlocker" (anti-bot protected sites on Piloterr\'s allowed list, 3 credits).'),
+        engine: oneOf(ENGINES, 'Fetch engine: "crawler" (default, plain HTTP, 100 credits), "rendering" (headless browser for JavaScript pages, 200 credits) or "webunlocker" (anti-bot protected sites on Piloterr\'s allowed list, 300 credits).'),
         extractMode: oneOf(EXTRACT_MODES, 'Output format: "markdown" (default), "text" or "html" (the page source).'),
         onlyMainContent: bool("Keep only the <main> or <article> content when the page has one. Default: true."),
         maxChars: int("Maximum characters to return. Default: 50000.", 100),

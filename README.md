@@ -84,7 +84,7 @@ Requires OpenClaw 2026.12.3 or later.
 
 ## Credits
 
-Every call uses Piloterr credits: 1 per Google search, 1 per crawler fetch, 2 per rendering fetch and 3 per web unlocker fetch. See [docs.piloterr.com](https://docs.piloterr.com) for plans and limits. Errors such as an invalid key, missing credits or a rate limit come back as a readable message, and the API key never appears in it.
+Every call uses Piloterr credits: 100 per Google search, 100 per crawler fetch, 200 per rendering fetch and 300 per web unlocker fetch. See [docs.piloterr.com](https://docs.piloterr.com) for plans and limits. Errors such as an invalid key, missing credits or a rate limit come back as a readable message, and the API key never appears in it.
 
 ## Privacy
 

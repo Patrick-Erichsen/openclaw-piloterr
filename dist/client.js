@@ -5,7 +5,7 @@ export const API_KEY_ENV_VAR = "PILOTERR_API_KEY";
 export const API_BASE_URL = "https://api.piloterr.com";
 export const SIGNUP_URL = "https://app.piloterr.com";
 export const DOCS_URL = "https://docs.piloterr.com";
-export const USER_AGENT = "openclaw-piloterr/0.1.0";
+export const USER_AGENT = "openclaw-piloterr/0.1.1";
 const MAX_ERROR_DETAIL_CHARS = 300;
 /** An error whose message is safe to show to the user and the model. It never contains the API key. */
 export class PiloterrError extends Error {

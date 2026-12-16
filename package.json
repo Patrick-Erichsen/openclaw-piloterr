@@ -1,6 +1,6 @@
 {
   "name": "@piloterr/openclaw-piloterr",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "OpenClaw plugin for Piloterr: Google web_search provider, web_fetch provider, and piloterr_search / piloterr_scrape tools.",
   "license": "MIT",
   "author": "Piloterr (https://www.piloterr.com)",
